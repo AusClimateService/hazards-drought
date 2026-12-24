@@ -30,6 +30,28 @@ Aridity categories based on AI values are as follows:
 > -> Percent change in AI relative to GWL1.2.<br>
 > -> Categorical change in AI relative to GWL1.2.<br>
 
+## Aridity analysis
+
+This repository contains aridity calculation workflows
+developed for Australian Climate Service assessments.
+
+### National Climate Risk Assessment (2025)
+
+The original aridity workflow associated with Australia's
+first National Climate Risk Assessment is preserved in
+the release `ncra-2025-aridity-v1.0`.
+
+### Updated Australian aridity projections
+
+Updated CMIP6 aridity and CO2-responsive reference
+evapotranspiration calculations are documented in:
+
+[Aridity analysis](aridity/README.md)
+
+The updated workflow supports a forthcoming publication
+in the Journal of Southern Hemisphere Earth Systems Science.
+
+
 ### Rainfall 15th percentile (p15)
 Rainfall percentiles are statistical measures used to evaluate and interpret precipitation data. They indicate the relative ranking of a given rainfall amount within a historical reference period. 
 - We compute the 15th percentile on a three-month rainfall aggregation (smiliar to SPI).

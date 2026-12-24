@@ -39,7 +39,7 @@ def calc_AI(pr_file,e0_file,syear,eyear):
         
     # add attributes
     computed_AI.attrs['units']         = ''
-    computed_AI.attrs['long_name']     = 'Aridity index, ratio of precipitation to (potential)evepotranspiration'
+    computed_AI.attrs['long_name']     = 'Aridity index, ratio of precipitation to (potential)evapotranspiration'
     computed_AI.attrs['standard_name'] = 'Aridity Index'
     ds = computed_AI.to_dataset(name = 'AI')
 

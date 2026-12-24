@@ -9,7 +9,66 @@ import matplotlib.pyplot as plt
 import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 
-    
+
+CMIP6_master_dict = {
+    "BOM":{
+        "BARPA-R":{
+            "ACCESS-CM2":{"r4i1p1f1"},
+            "ACCESS-ESM1-5":{"r6i1p1f1"},
+            "CESM2":{"r11i1p1f1"},
+            "CMCC-ESM2":{"r1i1p1f1"},
+            "EC-Earth3":{"r1i1p1f1"},
+            "MPI-ESM1-2-HR":{"r1i1p1f1"},
+            "NorESM2-MM":{"r1i1p1f1"}
+            }
+        },
+    "CSIRO":{
+        "CCAM-v2203-SN":{
+            "ACCESS-CM2":{"r4i1p1f1"},
+            "ACCESS-ESM1-5":{"r6i1p1f1"},
+            "CESM2":{"r11i1p1f1"},
+            "CMCC-ESM2":{"r1i1p1f1"},
+            "CNRM-ESM2-1":{"r1i1p1f2"},
+            "EC-Earth3":{"r1i1p1f1"},
+            "NorESM2-MM":{"r1i1p1f1"}
+            }
+        },
+    "NSW-Government":{
+        "NARCliM2-0-WRF412R3":{
+            "ACCESS-ESM1-5":{"r6i1p1f1"},
+            "EC-Earth3-Veg":{"r1i1p1f1"},
+            "MPI-ESM1-2-HR":{"r1i1p1f1"},
+            "NorESM2-MM":{"r1i1p1f1"},
+            "UKESM1-0-LL":{"r1i1p1f2"}
+            },
+        "NARCliM2-0-WRF412R5":{
+            "ACCESS-ESM1-5":{"r6i1p1f1"},
+            "EC-Earth3-Veg":{"r1i1p1f1"},
+            "MPI-ESM1-2-HR":{"r1i1p1f1"},
+            "NorESM2-MM":{"r1i1p1f1"},
+            "UKESM1-0-LL":{"r1i1p1f2"}
+            }
+        },
+    "UQ-DEC":{
+        "CCAMoc-v2112":{
+            "ACCESS-CM2":{"r2i1p1f1"},
+            "ACCESS-ESM1-5":{"r20i1p1f1","r40i1p1f1"},
+            "CNRM-CM6-1-HR":{"r1i1p1f2"},
+            "NorESM2-MM":{"r1i1p1f1"}
+            },
+        "CCAM-v2105":{
+            "ACCESS-ESM1-5":{"r6i1p1f1"},
+            "CMCC-ESM2":{"r1i1p1f1"},
+            "EC-Earth3":{"r1i1p1f1"},
+            "FGOALS-g3":{"r4i1p1f1"},
+            "GFDL-ESM4":{"r1i1p1f1"},
+            "GISS-E2-1-G":{"r2i1p1f2"},
+            "MPI-ESM1-2-LR":{"r9i1p1f1"},
+            "MRI-ESM2-0":{"r1i1p1f1"}
+            }
+        }
+    }
+
 def get_file_paths(root_directory, file_extension,include=None,exclude=None):
     '''
     Collects files names recursively and uses file extension and list of custom terms to narrow search.
